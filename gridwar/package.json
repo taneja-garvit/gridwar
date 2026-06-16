@@ -1,0 +1,11 @@
+{
+  "name": "gridwar",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  }
+}
+
